@@ -1,6 +1,6 @@
 # Uohana Nashaat
 
-I build digital products that feel polished, useful, and human. My work sits at the intersection of product design, frontend craft, and practical AI workflows.
+I build digital products that feel polished, useful, and lifeful. My work sits at the intersection of product design, frontend craft, and practical AI workflows.
 
 I like turning rough ideas into clear experiences: landing pages, store interfaces, admin tools, and systems that are easy to use without being overbuilt.
 
@@ -12,16 +12,6 @@ I like turning rough ideas into clear experiences: landing pages, store interfac
 - AI-assisted workflows and reusable developer kits
 - Small, useful experiments that actually solve a problem
 
-## Featured projects
-
-- [Landing Page Kit](https://github.com/Uohaana/landing-page-kit) — polished storefront and brand pages
-- [About Page Kit](https://github.com/Uohaana/about-page-kit) — narrative pages that match a brand
-- [Admin Panel Kit](https://github.com/Uohaana/admin-panel-kit) — dashboards, products, orders, and settings
-- [Store Admin Kit](https://github.com/Uohaana/store-admin-kit) — stock, inventory, and order operations
-- [UI Styling Kit](https://github.com/Uohaana/ui-styling-kit) — Tailwind + shadcn patterns for consistent interfaces
-- [Agent Reach](https://github.com/Uohaana/agent-reach) — tool routing and research workflows for AI agents
-- [Skills Library](https://github.com/Uohaana/skills-library) — reusable AI skill collections
-- [My Skills](https://github.com/Uohaana/my-skills) — practical skill docs for building with AI
 
 ## Current vibe
 
